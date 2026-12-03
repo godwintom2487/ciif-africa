@@ -4,7 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Programmes · CIIFA</title>
-<meta name="description" content="CIIFA's programmes, from a free first step into the creative industries to a full creative business school: the Skill Pool, CBA for Africa, bootcamps, the AMEDI Festival and more.">
+<meta name="description" content="CIIFA&#x27;s programmes, from a free first step into the creative industries to a full creative business school: the Skill Pool, CBA for Africa, bootcamps, the AMEDI Festival and more.">
+<meta name="theme-color" content="#111418">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
@@ -15,76 +16,169 @@
 <meta property="og:image" content="https://ciif.africa/assets/img/og-card.jpg">
 <meta property="og:url" content="https://ciif.africa/programmes.html">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/ciifa.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-
-<nav class="nav">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
   <div class="wrap">
-    <a class="logo" href="index.html"><img class="lm-light" src="assets/img/ciifa-logo.png" alt="CIIFA"><img class="lm-dark" src="assets/img/ciifa-logo-dark.png" alt="CIIFA"></a>
-    <button class="menubtn" aria-label="Menu">Menu</button>
-    <div class="navlinks">
+    <a class="nav__logo" href="index.html" aria-label="CIIFA home"><img class="logo-dark" src="assets/img/ciifa-logo-dark.png" alt="CIIFA - Creative Industries Initiative for Africa" width="97" height="38"><img class="logo-light" src="assets/img/ciifa-logo.png" alt="" width="97" height="38"></a>
+    <nav class="nav__links" aria-label="Main">
       <a href="safehouse.html">The SafeHouse</a>
-      <a href="programmes.html">Programmes</a>
+      <a href="programmes.html" aria-current="page">Programmes</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
-      <a class="cta" href="safehouse.html#book">Book a visit</a>
-    </div>
-  </div>
-</nav>
-
-<header class="hero slim photo" style="--img:url('assets/img/photos/programmes-ciifa.jpg')">
-  <div class="wrap">
-    <div class="kicker">Programmes</div>
-    <h1>Start where you are.</h1>
-    <p class="lead">Whether you're curious about the creative industries or already building a company in them, there's a CIIFA programme that meets you there.</p>
+      <a class="btn btn-lime nav__cta" href="safehouse.html#book">Book a visit</a>
+    </nav>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
   </div>
 </header>
+<div class="menu" id="menu" aria-hidden="true">
+  <ul class="menu__links">
+    <li><a href="index.html"><small>01</small>Home</a></li>
+    <li><a href="safehouse.html"><small>02</small>The SafeHouse</a></li>
+    <li><a href="programmes.html" aria-current="page"><small>03</small>Programmes</a></li>
+    <li><a href="about.html"><small>04</small>About</a></li>
+    <li><a href="contact.html"><small>05</small>Contact</a></li>
+  </ul>
+  <a class="btn btn-lime" href="safehouse.html#book">Book a visit <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  <div class="menu__foot">
+    <a href="mailto:info@ciif.africa">info@ciif.africa</a>
+    <a href="tel:+2347017341434">0701 734 1434</a>
+    <span>4B Onikoyi Lane, Parkview Estate, Ikoyi, Lagos</span>
+  </div>
+</div>
+<main id="main">
 
-<section class="block">
-  <div class="wrap prose">
-
-    <h2 id="skill-pool">The Skill Pool</h2>
-    <p>The free first step. The Skill Pool maps the creative industries into clear paths so you can see where you fit, what to learn, and what each road pays. Start as a complete beginner and climb as far as you want to go.</p>
-    <p><a href="contact.html"><strong>Ask us about joining →</strong></a></p>
-
-    <h2 id="cba">CBA for Africa</h2>
-    <p>Our flagship: the Creative Business Academy for Africa, a creative business school run with the Creative Talent Foundation. For the founders, managers and operators who want to turn creative work into real companies.</p>
-    <p><a href="https://cbaforafrica.org" target="_blank" rel="noopener"><strong>Visit cbaforafrica.org →</strong></a></p>
-
-    <h2 id="enterprise">Business bootcamps</h2>
-    <p>Short, intense and practical: four-weekend bootcamps in the business of music, fashion and film. No exams, just real deliverables you leave with. Dates for the next cohorts will be announced here and on our socials.</p>
-    <p><a href="contact.html"><strong>Get notified when dates land →</strong></a></p>
-
-    <h2 id="amedi">The AMEDI Festival</h2>
-    <p>AMEDI means "welcome" in Ibibio. Once a year, Lagos opens its doors to Africa's creative economy: five days of ideas, trade, a career fair and one unforgettable closing night. If you only come to one thing we do, come to this.</p>
-    <p id="career-fair"><a href="contact.html"><strong>Partner or exhibit at AMEDI →</strong></a></p>
-
-    <h2 id="investors">The Investors Session</h2>
-    <p>A private room we're designing for the people who fund the creative economy. Invitation only, coming in 2027. If that's you, introduce yourself and we'll keep you close.</p>
-    <p><a href="contact.html"><strong>Join the invitation list →</strong></a></p>
-
-    <div class="notice"><strong>Not sure where to start?</strong> <a href="contact.html">Write to us</a> and tell us about yourself in two sentences. We'll point you at the right door.</div>
+<section class="page-hero on-ink page-hero--media" aria-labelledby="page-title">
+  <div class="page-hero__art" data-africa="ambient" aria-hidden="true"><canvas></canvas></div>
+  <div class="wrap">
+    <span class="eyebrow"><svg viewBox="0 0 171 191" aria-hidden="true"><path d="M60 0L78 0L130 15L159 68L171 69L147 110L150 137L117 182L95 191L76 142L79 121L60 86L57 84L24 90L0 68L6 35L38 1Z"/></svg>Programmes</span>
+    <h1 id="page-title">Start where you are.</h1>
+    <p class="lead">Whether you’re curious about the creative industries or already building a company in them, there’s a CIIFA programme that meets you there.</p>
+    <figure class="page-hero__media">
+      <img src="assets/img/photos/programmes-ciifa.jpg" alt="A speaker at a CIIFA intellectual property session in Lagos" width="1600" height="1067">
+    </figure>
   </div>
 </section>
 
-<footer>
+<section class="section after-media">
+  <div class="wrap prog-layout">
+    <aside class="prog-index" aria-label="Programmes on this page">
+      <span class="eyebrow"><svg viewBox="0 0 171 191" aria-hidden="true"><path d="M60 0L78 0L130 15L159 68L171 69L147 110L150 137L117 182L95 191L76 142L79 121L60 86L57 84L24 90L0 68L6 35L38 1Z"/></svg>Five ways in</span>
+      <ol>
+        <li><a href="#skill-pool"><span>01</span>The Skill Pool</a></li>
+        <li><a href="#bootcamps"><span>02</span>Business bootcamps</a></li>
+        <li><a href="#cba"><span>03</span>CBA for Africa</a></li>
+        <li><a href="#amedi"><span>04</span>The AMEDI Festival</a></li>
+        <li><a href="#investors"><span>05</span>The Investors Session</a></li>
+      </ol>
+    </aside>
+
+    <div class="prog-list">
+      <article class="prog" id="skill-pool" aria-labelledby="p1">
+        <span class="prog__no" aria-hidden="true">01</span>
+        <div class="prog__body" data-reveal>
+          <div class="prog__tags"><span class="tag tag--lime">Free</span><span class="tag">The first step</span></div>
+          <div class="prog__head" data-logo="plate">
+            <div>
+              <h2 id="p1">The Skill Pool</h2>
+            </div>
+            <figure class="prog__logo"><img src="assets/img/programmes/the-skill-pool.webp" alt="The Skill Pool logo" width="760" height="317" loading="lazy"></figure>
+          </div>
+          <p>The free first step. The Skill Pool maps the creative industries into clear paths so you can see where you fit, what to learn, and what each road pays. Start as a complete beginner and climb as far as you want to go.</p>
+          <a class="link-arrow" href="contact.html">Ask us about joining <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+
+      <article class="prog" id="bootcamps" aria-labelledby="p2">
+        <span class="prog__no" aria-hidden="true">02</span>
+        <div class="prog__body" data-reveal>
+          <div class="prog__tags"><span class="tag">Four weekends</span><span class="tag">Music · Fashion · Film</span></div>
+          <div class="prog__head" data-logo="sticker">
+            <div>
+              <h2 id="p2">Business bootcamps</h2>
+            </div>
+            <figure class="prog__logo prog__logo--sticker"><img src="assets/img/programmes/cba-bootcamp-series.webp" alt="CBA Bootcamp Series logo: Music, Film, Fashion" width="560" height="468" loading="lazy"></figure>
+          </div>
+          <p>Short, intense and practical: four-weekend bootcamps in the business of music, fashion and film. No exams, just real deliverables you leave with. Dates for the next cohorts will be announced here and on our socials.</p>
+          <a class="link-arrow" href="contact.html">Get notified when dates land <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+
+      <article class="prog prog--feature" id="cba" aria-labelledby="p3">
+        <span class="prog__no" aria-hidden="true">03</span>
+        <div class="prog__body" data-reveal>
+          <div class="prog__tags"><span class="tag tag--lime">Flagship</span><span class="tag">With the Creative Talent Foundation</span></div>
+          <div class="prog__head" data-logo="wide">
+            <div>
+              <h2 id="p3">CBA for Africa</h2>
+            </div>
+            <figure class="prog__logo prog__logo--wide prog__logo--bare"><img src="assets/img/programmes/cba-for-africa-on-dark.webp" alt="Creative Business Academy for Africa logo" width="1000" height="412" loading="lazy"></figure>
+          </div>
+          <p>Our flagship: the Creative Business Academy for Africa, a creative business school run with the Creative Talent Foundation. For the founders, managers and operators who want to turn creative work into real companies.</p>
+          <a class="link-arrow" href="https://cbaforafrica.org" target="_blank" rel="noopener">Visit cbaforafrica.org <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+        </div>
+      </article>
+
+      <article class="prog" id="amedi" aria-labelledby="p4">
+        <span class="prog__no" aria-hidden="true">04</span>
+        <div class="prog__body" data-reveal>
+          <div class="prog__tags"><span class="tag">Once a year</span><span class="tag">Five days · Lagos</span></div>
+          <div class="prog__head" data-logo="wide">
+            <div>
+              <h2 id="p4">The AMEDI Festival</h2>
+            </div>
+            <figure class="prog__logo prog__logo--wide"><img src="assets/img/programmes/amedi-festival.webp" alt="AMEDI Festival logo" width="1000" height="215" loading="lazy"></figure>
+          </div>
+          <div class="amedi"><b>Amedi</b><span>means “welcome” in Ibibio.</span></div>
+          <p>Once a year, Lagos opens its doors to Africa’s creative economy: five days of ideas, trade, a career fair and one unforgettable closing night. If you only come to one thing we do, come to this.</p>
+          <a class="link-arrow" href="contact.html">Partner or exhibit at AMEDI <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+
+      <article class="prog" id="investors" aria-labelledby="p5">
+        <span class="prog__no" aria-hidden="true">05</span>
+        <div class="prog__body" data-reveal>
+          <div class="prog__tags"><span class="tag tag--ink">Invitation only</span><span class="tag">Coming in 2027</span></div>
+          <h2 id="p5">The Investors Session</h2>
+          <p>A private room we’re designing for the people who fund the creative economy. Invitation only, coming in 2027. If that’s you, introduce yourself and we’ll keep you close.</p>
+          <a class="link-arrow" href="contact.html">Join the invitation list <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="cta-band" aria-labelledby="cta-title">
+  <svg class="cta-band__mark" viewBox="-2 -2 175 195" aria-hidden="true"><path d="M60 0L78 0L130 15L159 68L171 69L147 110L150 137L117 182L95 191L76 142L79 121L60 86L57 84L24 90L0 68L6 35L38 1Z"/></svg>
   <div class="wrap">
-    <div class="cols">
-      <div>
-        <div class="flogo"><img src="assets/img/ciifa-logo-dark.png" alt="CIIFA" style="height:36px;width:auto"></div>
-        <p>The Creative Industries Initiative for Africa. Lagos, Nigeria.</p>
-        <p style="margin-top:10px">4B Onikoyi Lane, Parkview Estate, Ikoyi, Lagos</p>
+    <div>
+      <span class="eyebrow"><svg viewBox="0 0 171 191" aria-hidden="true"><path d="M60 0L78 0L130 15L159 68L171 69L147 110L150 137L117 182L95 191L76 142L79 121L60 86L57 84L24 90L0 68L6 35L38 1Z"/></svg>Get in touch</span>
+      <h2 id="cta-title">Not sure where to start?</h2>
+    </div>
+    <div>
+      <p>Write to us and tell us about yourself in two sentences. We’ll point you at the right door.</p>
+      <a class="btn btn-ink" href="contact.html">Write to us <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer__top">
+      <div class="footer__brand">
+        <img src="assets/img/ciifa-logo-dark.png" alt="CIIFA" width="112" height="44" loading="lazy">
+        <a class="footer__mail" href="mailto:info@ciif.africa">info@ciif.africa</a>
+        <p class="footer__addr">The Creative Industries Initiative for Africa. Lagos, Nigeria.<br>4B Onikoyi Lane, Parkview Estate, Ikoyi, Lagos</p>
       </div>
-      <div>
+      <div class="footer__col">
         <h4>Visit</h4>
         <a href="safehouse.html">The SafeHouse</a>
-        <a href="programmes/food-days.html">Food Days</a>
+        <a href="https://ciif.africa/programmes/food-days.html">Food Days</a>
         <a href="programmes.html">Programmes</a>
       </div>
-      <div>
+      <div class="footer__col">
         <h4>CIIFA</h4>
         <a href="about.html">About &amp; team</a>
         <a href="contact.html">Contact</a>
@@ -92,13 +186,13 @@
         <a href="tel:+2347017341434">0701 734 1434</a>
       </div>
     </div>
-    <div class="legal">
-      <span>© 2026 Creative Industries Initiative for Africa (CIIFA). · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span>
+    <div class="footer__legal">
+      <span>© <span data-year>2026</span> Creative Industries Initiative for Africa (CIIFA). · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span>
       <span>CBA for Africa is executed by CIIFA for the Creative Talent Foundation (CTF).</span>
     </div>
   </div>
 </footer>
-
-<script src="assets/js/nav.js"></script>
+<script src="assets/js/site.js" defer></script>
+<script src="assets/js/africa.js" defer></script>
 </body>
 </html>
