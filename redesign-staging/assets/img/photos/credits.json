@@ -1,0 +1,112 @@
+{
+ "hero-home": {
+  "photographer": "X",
+  "link": "https://unsplash.com/photos/man-using-black-laptop-computer-kwzWjTnDPLk",
+  "alt": "man using black laptop computer"
+ },
+ "about": {
+  "photographer": "Iwaria Inc.",
+  "link": "https://unsplash.com/photos/a-group-of-people-sitting-on-a-couch-looking-at-a-laptop-M7ALc3UuX_g",
+  "alt": "a group of people sitting on a couch looking at a laptop"
+ },
+ "programmes": {
+  "photographer": "ANYA RICHTER",
+  "link": "https://unsplash.com/photos/people-painting-at-a-table-in-an-art-class-H-O7gUaKMow",
+  "alt": "People painting at a table in an art class."
+ },
+ "impact": {
+  "photographer": "Ben Iwara",
+  "link": "https://unsplash.com/photos/a-man-standing-in-front-of-a-whiteboard-in-a-classroom-I1RdB0D-Pyo",
+  "alt": "a man standing in front of a whiteboard in a classroom"
+ },
+ "events": {
+  "photographer": "Nainoa Shizuru",
+  "link": "https://unsplash.com/photos/concert-photos-NcdG9mK3PBY",
+  "alt": "concert photos"
+ },
+ "news": {
+  "photographer": "Martin Bekerman",
+  "link": "https://unsplash.com/photos/two-boys-standing-behind-boy-using-camera-2KxyxmXOjPs",
+  "alt": "two boys standing behind boy using camera"
+ },
+ "partner": {
+  "photographer": "Radission US",
+  "link": "https://unsplash.com/photos/two-people-shaking-hands-in-front-of-a-laptop-_XeQ8XEWb4Q",
+  "alt": "two people shaking hands in front of a laptop"
+ },
+ "cba": {
+  "photographer": "Ben Iwara",
+  "link": "https://unsplash.com/photos/a-group-of-people-sitting-at-a-table-DCxKnW6nH3A",
+  "alt": "a group of people sitting at a table"
+ },
+ "skill-pool": {
+  "photographer": "Iwaria Inc.",
+  "link": "https://unsplash.com/photos/a-person-sitting-on-a-bench-with-a-laptop-SESt1VL2D-w",
+  "alt": "a person sitting on a bench with a laptop"
+ },
+ "enterprise": {
+  "photographer": "Levi Meir Clancy",
+  "link": "https://unsplash.com/photos/a-woman-in-a-green-and-blue-dress-with-her-hands-on-her-hips-fyzfGBCkrWM",
+  "alt": "a woman in a green and blue dress with her hands on her hips"
+ },
+ "career-fair": {
+  "photographer": "Faustina Okeke",
+  "link": "https://unsplash.com/photos/people-signing-documents-at-a-red-table-with-flags-aMNFii9MWUE",
+  "alt": "People signing documents at a red table with flags."
+ },
+ "safehouse": {
+  "photographer": "CIIFA",
+  "link": "",
+  "alt": "CIIFA SafeHouse, Ikoyi, Lagos (own photography)"
+ },
+ "sh-studio": {
+  "photographer": "CIIFA",
+  "link": "",
+  "alt": "CIIFA SafeHouse, Ikoyi, Lagos (own photography)"
+ },
+ "sh-room": {
+  "photographer": "CIIFA",
+  "link": "",
+  "alt": "CIIFA SafeHouse, Ikoyi, Lagos (own photography)"
+ },
+ "sh-lawn": {
+  "photographer": "CIIFA",
+  "link": "",
+  "alt": "The CIIFA SafeHouse lawn, Ikoyi, Lagos (own photography)"
+ },
+ "sh-meeting": {
+  "photographer": "CIIFA",
+  "link": "",
+  "alt": "CIIFA SafeHouse, Ikoyi, Lagos (own photography)"
+ },
+ "sh-lawn-day": {
+  "photographer": "CIIFA",
+  "link": "",
+  "alt": "The CIIFA SafeHouse lawn, Ikoyi, Lagos (own photography)"
+ },
+ "hero-ciifa": {
+  "photographer": "CIIFA",
+  "link": "",
+  "alt": "CIIFA x WIPO Intellectual Property Workshop, Lagos 2023 (own photography)"
+ },
+ "prog-session": {
+  "photographer": "CIIFA",
+  "link": "",
+  "alt": "CIIFA x WIPO Intellectual Property Workshop, Lagos 2023 (own photography)"
+ },
+ "partner-ciifa": {
+  "photographer": "CIIFA",
+  "link": "",
+  "alt": "CIIFA x WIPO Intellectual Property Workshop, Lagos 2023 (own photography)"
+ },
+ "about-ciifa": {
+  "photographer": "CIIFA",
+  "link": "",
+  "alt": "CIIFA x WIPO IP Workshop, Lagos 2023 (own photography)"
+ },
+ "programmes-ciifa": {
+  "photographer": "CIIFA",
+  "link": "",
+  "alt": "CIIFA x WIPO IP Workshop, Lagos 2023 (own photography)"
+ }
+}

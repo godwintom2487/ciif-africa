@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Privacy Policy · CIIFA</title>
 <meta name="description" content="How the Creative Industries Initiative for Africa (CIIFA) collects, uses and protects personal information on ciif.africa.">
+<meta name="theme-color" content="#111418">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/img/favicon-192.png">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
@@ -15,51 +16,84 @@
 <meta property="og:image" content="https://ciif.africa/assets/img/og-card.jpg">
 <meta property="og:url" content="https://ciif.africa/privacy.html">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/ciifa.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-
-<nav class="nav">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
   <div class="wrap">
-    <a class="logo" href="index.html"><img class="lm-light" src="assets/img/ciifa-logo.png" alt="CIIFA - Creative Industries Initiative for Africa"><img class="lm-dark" src="assets/img/ciifa-logo-dark.png" alt="CIIFA - Creative Industries Initiative for Africa"></a>
-    <button class="menubtn" aria-label="Menu">Menu</button>
-    <div class="navlinks">
+    <a class="nav__logo" href="index.html" aria-label="CIIFA home"><img class="logo-dark" src="assets/img/ciifa-logo-dark.png" alt="CIIFA - Creative Industries Initiative for Africa" width="97" height="38"><img class="logo-light" src="assets/img/ciifa-logo.png" alt="" width="97" height="38"></a>
+    <nav class="nav__links" aria-label="Main">
       <a href="safehouse.html">The SafeHouse</a>
       <a href="programmes.html">Programmes</a>
       <a href="about.html">About</a>
       <a href="contact.html">Contact</a>
-      <a class="cta" href="safehouse.html#book">Book a visit</a>
-    </div>
-  </div>
-</nav>
-
-<header class="hero slim">
-  <div class="wrap">
-    <div class="kicker">Legal</div>
-    <h1>Privacy Policy</h1>
-    <p class="lead">How we collect, use and protect personal information on ciif.africa. Last updated: 12 July 2026.</p>
+      <a class="btn btn-lime nav__cta" href="safehouse.html#book">Book a visit</a>
+    </nav>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
   </div>
 </header>
+<div class="menu" id="menu" aria-hidden="true">
+  <ul class="menu__links">
+    <li><a href="index.html"><small>01</small>Home</a></li>
+    <li><a href="safehouse.html"><small>02</small>The SafeHouse</a></li>
+    <li><a href="programmes.html"><small>03</small>Programmes</a></li>
+    <li><a href="about.html"><small>04</small>About</a></li>
+    <li><a href="contact.html"><small>05</small>Contact</a></li>
+  </ul>
+  <a class="btn btn-lime" href="safehouse.html#book">Book a visit <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  <div class="menu__foot">
+    <a href="mailto:info@ciif.africa">info@ciif.africa</a>
+    <a href="tel:+2347017341434">0701 734 1434</a>
+    <span>4B Onikoyi Lane, Parkview Estate, Ikoyi, Lagos</span>
+  </div>
+</div>
+<main id="main">
 
-<section class="block">
-  <div class="wrap prose">
-    <h2>1. Who we are</h2>
+<section class="page-hero on-ink" aria-labelledby="page-title">
+  <div class="page-hero__art" data-africa="ambient" aria-hidden="true"><canvas></canvas></div>
+  <div class="wrap">
+    <span class="eyebrow"><svg viewBox="0 0 171 191" aria-hidden="true"><path d="M60 0L78 0L130 15L159 68L171 69L147 110L150 137L117 182L95 191L76 142L79 121L60 86L57 84L24 90L0 68L6 35L38 1Z"/></svg>Legal</span>
+    <h1 id="page-title">Privacy Policy</h1>
+    <p class="lead">How we collect, use and protect personal information on ciif.africa. Last updated: 12 July 2026.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap legal">
+    <nav class="toc" aria-label="On this page">
+      <span class="eyebrow">On this page</span>
+      <ol>
+          <li><a href="#1-who-we-are">Who we are</a></li>
+          <li><a href="#2-what-this-policy-covers">What this policy covers</a></li>
+          <li><a href="#3-the-information-we-collect">The information we collect</a></li>
+          <li><a href="#4-how-we-use-your-information">How we use your information</a></li>
+          <li><a href="#5-legal-basis">Legal basis</a></li>
+          <li><a href="#6-sharing">Sharing</a></li>
+          <li><a href="#7-retention">Retention</a></li>
+          <li><a href="#8-security">Security</a></li>
+          <li><a href="#9-your-rights">Your rights</a></li>
+          <li><a href="#10-children">Children</a></li>
+          <li><a href="#11-changes-to-this-policy">Changes to this policy</a></li>
+      </ol>
+    </nav>
+    <article class="prose">
+<h2 id="1-who-we-are">1. Who we are</h2>
     <p>This website, <strong>ciif.africa</strong>, is operated by <strong>Creative Industries Initiative for Africa (C.I.I.F.A.) Limited</strong> ("CIIFA", "we", "us"), a company registered in Nigeria with its office at 4B Onikoyi Lane, Parkview Estate, Ikoyi, Lagos. For anything in this policy, contact us at <a href="mailto:info@ciif.africa?subject=Privacy">info@ciif.africa</a> or 0701 734 1434.</p>
 
-    <h2>2. What this policy covers</h2>
+    <h2 id="2-what-this-policy-covers">2. What this policy covers</h2>
     <p>This policy covers personal information collected through this website. CIIFA programmes (such as CBA for Africa, the Skill Pool Initiative, the Enterprise Programme, the Creative Career Fair and the CIIFA SafeHouse) may run their own platforms with their own privacy notices; where a programme collects data through its own application, registration or learning systems, that programme's notice applies alongside this one.</p>
 
-    <h2>3. The information we collect</h2>
+    <h2 id="3-the-information-we-collect">3. The information we collect</h2>
     <ul>
-      <li><strong>Information you send us.</strong> This site does not use account registration or web forms today, you contact us by email or phone. When you do, we receive what you choose to share: typically your name, contact details and the content of your message (for example a partnership enquiry, a SafeHouse booking request, or a programme question).</li>
+      <li><strong>Information you send us.</strong> This site does not use account registration. When you use our contact or booking forms, or write to us by email or phone, we receive what you choose to share. When you do, we receive what you choose to share: typically your name, contact details and the content of your message (for example a partnership enquiry, a SafeHouse booking request, or a programme question).</li>
       <li><strong>Technical information.</strong> Our hosting provider records standard server logs (IP address, browser type, pages requested, timestamps) for security and reliability.</li>
-      <li><strong>Fonts.</strong> This site loads the Outfit typeface from Google Fonts. Your browser requests the font files from Google's servers, which means Google receives your IP address. See Google's privacy policy for how it handles such requests.</li>
+      <li><strong>Fonts.</strong> This site uses the Outfit typeface, served from our own website; no font request goes to any third party.</li>
       <li><strong>Cookies.</strong> We do not currently set cookies or run analytics or advertising trackers on this site. If that changes, we will update this policy and, where required, ask for your consent first.</li>
     </ul>
 
-    <h2>4. How we use your information</h2>
+    <h2 id="4-how-we-use-your-information">4. How we use your information</h2>
     <ul>
       <li>To respond to your enquiries and manage bookings, applications and partnerships you initiate.</li>
       <li>To deliver services you request, for example confirming a SafeHouse booking or following up a programme application.</li>
@@ -67,10 +101,10 @@
       <li>To keep the website and our operations secure, and to meet legal and regulatory obligations.</li>
     </ul>
 
-    <h2>5. Legal basis</h2>
+    <h2 id="5-legal-basis">5. Legal basis</h2>
     <p>We process personal data in line with the <strong>Nigeria Data Protection Act 2023 (NDPA)</strong> and, where applicable, other data-protection laws. Our legal bases are: consent (when you contact us or ask for updates), contract (when we deliver a booking or service you requested), legitimate interests (running and securing our business), and legal obligation.</p>
 
-    <h2>6. Sharing</h2>
+    <h2 id="6-sharing">6. Sharing</h2>
     <p>We do not sell personal information. We share it only:</p>
     <ul>
       <li>with service providers who help us operate (such as email and hosting providers), under appropriate safeguards;</li>
@@ -78,62 +112,55 @@
       <li>where the law requires it, or to protect our rights, people or property.</li>
     </ul>
 
-    <h2>7. Retention</h2>
+    <h2 id="7-retention">7. Retention</h2>
     <p>We keep personal information only as long as needed for the purpose it was collected, for example, the life of an enquiry, booking or programme relationship, plus any period required by law (such as financial record-keeping), after which it is deleted or anonymised.</p>
 
-    <h2>8. Security</h2>
+    <h2 id="8-security">8. Security</h2>
     <p>We apply reasonable technical and organisational measures to protect personal information against loss, misuse and unauthorised access. No internet service can be guaranteed 100% secure, but we take the duty seriously and limit access to those who need it.</p>
 
-    <h2>9. Your rights</h2>
+    <h2 id="9-your-rights">9. Your rights</h2>
     <p>Under the NDPA you may request access to the personal data we hold about you, ask us to correct or delete it, object to or restrict processing, ask for portability, and withdraw consent at any time. Write to <a href="mailto:info@ciif.africa?subject=Data%20Rights%20Request">info@ciif.africa</a> and we will respond within the timelines the law sets. You also have the right to complain to the <strong>Nigeria Data Protection Commission (NDPC)</strong>.</p>
 
-    <h2>10. Children</h2>
+    <h2 id="10-children">10. Children</h2>
     <p>This website is aimed at adults and organisations. We do not knowingly collect personal information from children through this site; where a CIIFA programme admits participants under 18, consent and safeguards are handled through that programme's own processes.</p>
 
-    <h2>11. Changes to this policy</h2>
+    <h2 id="11-changes-to-this-policy">11. Changes to this policy</h2>
     <p>We may update this policy as the website and our programmes evolve. The "last updated" date at the top always reflects the current version, and significant changes will be flagged on this page.</p>
 
     <div class="notice"><strong>Questions?</strong> Contact <a href="mailto:info@ciif.africa?subject=Privacy">info@ciif.africa</a> · 0701 734 1434 · 4B Onikoyi Lane, Parkview Estate, Ikoyi, Lagos.</div>
+    </article>
   </div>
 </section>
-
-<footer>
+</main>
+<footer class="footer">
   <div class="wrap">
-    <div class="cols">
-      <div>
-        <div class="flogo"><img src="assets/img/ciifa-logo-dark.png" alt="CIIFA" style="height:36px;width:auto"></div>
-        <p>The Creative Industries Initiative for Africa builds the systems that turn African creative talent into an industry.</p>
-        <p style="margin-top:10px">4B Onikoyi Lane, Parkview Estate, Ikoyi, Lagos</p>
+    <div class="footer__top">
+      <div class="footer__brand">
+        <img src="assets/img/ciifa-logo-dark.png" alt="CIIFA" width="112" height="44" loading="lazy">
+        <a class="footer__mail" href="mailto:info@ciif.africa">info@ciif.africa</a>
+        <p class="footer__addr">The Creative Industries Initiative for Africa. Lagos, Nigeria.<br>4B Onikoyi Lane, Parkview Estate, Ikoyi, Lagos</p>
       </div>
-      <div>
-        <h4>Programmes</h4>
-        <a href="programmes/cba.html">CBA for Africa</a>
-        <a href="programmes/skill-pool.html">The Skill Pool</a>
-        <a href="programmes/enterprise.html">Enterprise Programme</a>
-        <a href="programmes/amedi.html">The AMEDI Festival</a>
-        <a href="programmes/investors-session.html">The Investors Session</a>
-        <a href="programmes/safehouse.html">CIIFA SafeHouse</a>
+      <div class="footer__col">
+        <h4>Visit</h4>
+        <a href="safehouse.html">The SafeHouse</a>
+        <a href="https://ciif.africa/programmes/food-days.html">Food Days</a>
+        <a href="programmes.html">Programmes</a>
       </div>
-      <div>
+      <div class="footer__col">
         <h4>CIIFA</h4>
-        <a href="about.html">About</a>
-        <a href="about-ctf.html">About CTF</a>
-        <a href="events.html">Events</a>
-        <a href="news.html">News</a>
-        <a href="impact.html">Impact</a>
-        <a href="partner.html">Partner With Us</a>
-        <a href="contact.html">Contact Us</a>
+        <a href="about.html">About &amp; team</a>
+        <a href="contact.html">Contact</a>
         <a href="mailto:info@ciif.africa">info@ciif.africa</a>
         <a href="tel:+2347017341434">0701 734 1434</a>
       </div>
     </div>
-    <div class="legal">
-      <span>© 2026 Creative Industries Initiative for Africa (CIIFA). · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span>
+    <div class="footer__legal">
+      <span>© <span data-year>2026</span> Creative Industries Initiative for Africa (CIIFA). · <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span>
       <span>CBA for Africa is executed by CIIFA for the Creative Talent Foundation (CTF).</span>
     </div>
   </div>
 </footer>
-
-<script src="assets/js/nav.js"></script>
+<script src="assets/js/site.js" defer></script>
+<script src="assets/js/africa.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /team-form.html
+Disallow: /thanks.html
+Disallow: /programmes/food-days.html
+
+Sitemap: https://ciif.africa/sitemap.xml
