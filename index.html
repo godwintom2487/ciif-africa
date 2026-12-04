@@ -12,14 +12,14 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="CIIFA">
 <meta property="og:title" content="CIIFA · Creative Industries Initiative for Africa">
-<meta property="og:description" content="CIIFA builds the programmes, spaces and events that help African creatives learn, work and earn: a creative business school, a talent pathway, a creative hub in Lagos and an annual festival.">
+<meta property="og:description" content="CIIFA builds the programmes, spaces and events that help African creatives learn, work and earn.">
 <meta property="og:image" content="https://ciif.africa/assets/img/og-card.jpg">
 <meta property="og:url" content="https://ciif.africa/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="assets/css/ciifa.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
-<body>
+<body class="has-light-hero">
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav">
   <div class="wrap">
@@ -51,33 +51,32 @@
 </div>
 <main id="main">
 
-<!-- ============ HERO ============ -->
-<section class="hero on-ink" data-africa-zone aria-labelledby="hero-title">
-  <div class="wrap hero__grid">
-    <div class="hero__copy">
-      <span class="eyebrow"><svg viewBox="0 0 171 191" aria-hidden="true"><path d="M60 0L78 0L130 15L159 68L171 69L147 110L150 137L117 182L95 191L76 142L79 121L60 86L57 84L24 90L0 68L6 35L38 1Z"/></svg>Creative Industries Initiative for Africa</span>
-      <h1 class="hero__title" id="hero-title">
-        <span class="line">We grow</span>
-        <span class="line">Africa’s</span>
-        <span class="line"><span class="rot" aria-hidden="true"><span class="is-active">creative</span><span>music</span><span>film</span><span>fashion</span></span><span class="sr-only">creative</span></span>
-        <span class="line">industries.</span>
-      </h1>
-      <p class="lead">African creativity moves the world. CIIFA builds the programmes, spaces and events that help the people behind it learn, work and earn properly.</p>
+<!-- ============ HERO: the people behind it ============ -->
+<section class="lh" data-liquid-hero aria-labelledby="hero-title">
+  <div class="lh__canvas" aria-hidden="true"><canvas class="lh__gl"></canvas></div>
+  <img class="lh__photo" src="assets/img/photos/hero-ciifa.jpg" data-focus-x="0.62" data-focus-y="0.55" alt="" width="1600" height="1067">
+  <div class="wrap lh__inner">
+    <div class="lh__stage" aria-hidden="true">
+      <div class="lh__fallback"><span>CIIF</span><svg viewBox="0 0 171 191"><path d="M60 0L78 0L130 15L159 68L171 69L147 110L150 137L117 182L95 191L76 142L79 121L60 86L57 84L24 90L0 68L6 35L38 1Z"/></svg></div>
+    </div>
+    <div class="lh__content">
+      <div class="lh__text">
+        <span class="eyebrow"><svg viewBox="0 0 171 191" aria-hidden="true"><path d="M60 0L78 0L130 15L159 68L171 69L147 110L150 137L117 182L95 191L76 142L79 121L60 86L57 84L24 90L0 68L6 35L38 1Z"/></svg>Creative Industries Initiative for Africa</span>
+        <h1 class="lh__title" id="hero-title">
+          <span class="line">We grow Africa’s</span>
+          <span class="line"><span class="rot" aria-hidden="true"><span class="is-active">creative</span><span>music</span><span>film</span><span>fashion</span></span><span class="sr-only">creative</span> industries.</span>
+        </h1>
+        <p class="lh__lead">African creativity moves the world. CIIFA builds the programmes, spaces and events that help the people behind it learn, work and earn properly.</p>
+      </div>
       <div class="btn-row">
-        <a class="btn btn-lime" href="programmes.html">See our programmes <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a class="btn btn-line" href="about.html">Our story</a>
+        <a class="btn btn-ink" href="programmes.html">See our programmes <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-paper" href="about.html">Our story</a>
       </div>
     </div>
-    <div class="hero__art" data-africa="hero" aria-hidden="true">
-      <canvas></canvas>
-      <div class="lagos"><span class="lagos__dot"></span><span class="lagos__line"></span><span class="lagos__label"><b>Lagos</b>6.45° N · 3.43° E</span></div>
-    </div>
-  </div>
-  <div class="wrap">
-    <div class="hero__foot">
-      <span class="scroll-cue"><i></i>Learn · Create · Partner</span>
-      <span>Programmes delivered with <strong>Google.org</strong>, the <strong>British Council</strong>, the <strong>French Embassy</strong>, <strong>SACEM</strong> and more.</span>
-    </div>
+    <button class="lh__peek" type="button" aria-pressed="false">
+      <span class="lh__blob" aria-hidden="true"></span>
+      <span><b>Meet the people behind it</b><small><span class="hint-hover">Move your cursor across the page</span><span class="hint-touch">Drag across, or tap here</span></small></span>
+    </button>
   </div>
 </section>
 
@@ -108,24 +107,24 @@
     <div class="rows">
       <article class="row" data-reveal>
         <span class="row__no">01</span>
-        <div class="row__title"><span class="eyebrow">Learn</span><h3><a href="programmes.html">Programmes that work</a></h3></div>
+        <div class="row__title"><span class="eyebrow">Learn</span><h3><a href="programmes.html"><span>Programmes that work</span></a></h3></div>
         <p>From a free first step into the creative industries to a full creative business school, our programmes meet you where you are.</p>
         <div class="row__img"><img src="assets/img/photos/prog-session.jpg" alt="A CIIFA workshop session in Lagos" width="1200" height="800" loading="lazy"></div>
-        <span class="row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <a class="row__go" href="programmes.html" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </article>
       <article class="row" data-reveal>
         <span class="row__no">02</span>
-        <div class="row__title"><span class="eyebrow">Create</span><h3><a href="safehouse.html">A creative home in Lagos</a></h3></div>
+        <div class="row__title"><span class="eyebrow">Create</span><h3><a href="safehouse.html"><span>A creative home in Lagos</span></a></h3></div>
         <p>The CIIFA SafeHouse in Ikoyi: studios, rooms, a meeting room and a lawn with a life of its own. See what’s on and book a space.</p>
         <div class="row__img"><img src="assets/img/photos/sh-lawn.jpg" alt="The SafeHouse lawn at night" width="1500" height="844" loading="lazy"></div>
-        <span class="row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <a class="row__go" href="safehouse.html" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </article>
       <article class="row" data-reveal>
         <span class="row__no">03</span>
-        <div class="row__title"><span class="eyebrow">Partner</span><h3><a href="contact.html">Build with us</a></h3></div>
+        <div class="row__title"><span class="eyebrow">Partner</span><h3><a href="contact.html?topic=partnership#write"><span>Build with us</span></a></h3></div>
         <p>Brands, employers and institutions work with CIIFA to reach, train and hire creative talent across Africa.</p>
         <div class="row__img"><img src="assets/img/photos/partner-ciifa.jpg" alt="CIIFA partners at an event in Lagos" width="1200" height="800" loading="lazy"></div>
-        <span class="row__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+        <a class="row__go" href="contact.html?topic=partnership#write" tabindex="-1" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       </article>
     </div>
   </div>
@@ -302,6 +301,7 @@
   </div>
 </footer>
 <script src="assets/js/site.js" defer></script>
-<script src="assets/js/africa.js" defer></script>
+<script src="assets/js/africa-mesh.js" defer></script>
+<script src="assets/js/hero-liquid.js" defer></script>
 </body>
 </html>

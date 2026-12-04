@@ -63,10 +63,22 @@
 
   /* rotating word in the home headline */
   const rot = d.querySelector('.rot');
-  if (rot && !reduce) {
+  if (rot) {
     const words = [...rot.children];
-    let i = 0;
-    setInterval(() => {
+    let i = Math.max(0, words.findIndex(w => w.classList.contains('is-active')));
+    // when the word sits inline, size its slot to the current word so the rest of the line glides
+    // a shorter next word: wait until the old word has slid away, then tighten the line;
+    // a longer one: open the slot straight away
+    const fit = flip => {
+      if (getComputedStyle(rot).display !== 'inline-grid') { rot.style.width = ''; return; }
+      const target = words[i].offsetWidth + (parseFloat(getComputedStyle(rot).paddingRight) || 0);
+      rot.style.transitionDelay = flip && target < rot.getBoundingClientRect().width ? '.45s' : '0s';
+      rot.style.width = target + 'px';
+    };
+    fit();
+    if (d.fonts && d.fonts.ready) d.fonts.ready.then(() => fit());
+    window.addEventListener('resize', () => fit());
+    if (!reduce) setInterval(() => {
       if (document.hidden) return;
       const prev = words[i];
       prev.classList.remove('is-active');
@@ -74,6 +86,7 @@
       setTimeout(() => prev.classList.remove('is-leaving'), 750);
       i = (i + 1) % words.length;
       words[i].classList.add('is-active');
+      fit(true);
     }, 2600);
   }
 
@@ -101,6 +114,12 @@
     b.disabled = false; const t = b.querySelector('span'); if (t && t.dataset.label) t.textContent = t.dataset.label;
   }));
   d.querySelectorAll('form.form button[type="submit"] span').forEach(t => { t.dataset.label = t.textContent; });
+
+  /* contact form: preselect the topic from links like contact.html?topic=partnership#write */
+  const topicSel = d.querySelector('select[name="topic"]');
+  const topicKey = new URLSearchParams(location.search).get('topic');
+  const TOPICS = { partnership: 'Partnership or sponsorship', safehouse: 'Booking the SafeHouse', fooddays: 'Food Days', programme: 'A programme', investors: 'The Investors Session', press: 'Press / media' };
+  if (topicSel && TOPICS[topicKey]) [...topicSel.options].forEach(o => { if (o.text === TOPICS[topicKey]) o.selected = true; });
 
   d.querySelectorAll('[data-year]').forEach(el => { el.textContent = new Date().getFullYear(); });
 })();
