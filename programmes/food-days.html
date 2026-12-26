@@ -3,206 +3,214 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="robots" content="noindex, nofollow">
-<title>Food Days · GT's Lawn at the SafeHouse</title>
-<meta name="description" content="Food Days at GT's Lawn, CIIFA SafeHouse, Ikoyi. Book your seat.">
+<title>Food Days · CIIFA SafeHouse</title>
+<meta name="description" content="Food Days: dinner on the lawn at the CIIFA SafeHouse in Ikoyi, Lagos.">
+<meta name="robots" content="noindex">
+<style>[hidden]{display:none!important}#paybox{background:var(--white);padding:28px;border:1px solid var(--line);border-radius:20px;display:grid;gap:14px}#failed{color:#A3261A;font-weight:600}#copyacct{background:none;border:0;border-bottom:1px solid;cursor:pointer;font:inherit}</style>
+<meta name="theme-color" content="#111418">
 <link rel="icon" type="image/png" sizes="32x32" href="../assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/img/favicon-192.png">
 <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300..800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/style.css">
-<style>
-  .fd-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:34px;align-items:start}
-  @media (max-width:900px){.fd-grid{grid-template-columns:1fr}}
-  .poster{border-radius:16px;box-shadow:var(--shadow);width:100%}
-  .seatbar{background:var(--chip);border:1px solid var(--border);border-radius:999px;height:16px;overflow:hidden;margin:10px 0 6px}
-  .seatbar i{display:block;height:100%;background:linear-gradient(90deg,var(--lime),var(--green))}
-  .seatnote{font:700 14px var(--disp)}
-  .bigprice{font:800 40px var(--disp);color:var(--green)}
-  .bigprice small{font:600 15px var(--disp);color:var(--muted)}
-  .paybox{background:var(--ink);color:#e8efe0;border-radius:16px;border-left:6px solid var(--lime);padding:26px;display:none}
-  .paybox.show{display:block}
-  .paybox h3{font:800 24px var(--disp);color:#fff;margin-bottom:4px}
-  .acct{background:#1c2117;border:1px solid #2a3122;border-radius:12px;padding:18px;margin:16px 0}
-  .acct .row{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid #2a3122;font-size:15.5px}
-  .acct .row:last-child{border-bottom:none}
-  .acct b{font-family:var(--disp)}
-  .acct .num{font:800 26px var(--disp);color:var(--lime);letter-spacing:.06em}
-  .copybtn{background:var(--lime);color:#0c0f0a;border:none;border-radius:999px;font:700 13.5px var(--disp);padding:8px 16px;cursor:pointer}
-  .soldout{display:none;background:var(--ink);color:#e8efe0;border-radius:16px;border-left:6px solid var(--news);padding:30px}
-  .soldout.show{display:block}
-  .soldout h2{font:800 30px var(--disp);color:#fff}
-  .menu-chips .chip{font-size:14.5px}
-  .closedform{opacity:.45;pointer-events:none}
-  .wa{display:inline-block;background:#25D366;color:#0c2b16;font:700 15px var(--disp);padding:12px 24px;border-radius:999px;margin-top:12px}
-  .wa:hover{text-decoration:none;background:#4be084}
-</style>
+<link rel="canonical" href="https://ciif.africa/programmes/food-days.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="CIIFA">
+<meta property="og:title" content="Food Days · CIIFA SafeHouse">
+<meta property="og:description" content="Food Days: dinner on the lawn at the CIIFA SafeHouse in Ikoyi, Lagos.">
+<meta property="og:image" content="https://ciif.africa/assets/img/og-card.jpg">
+<meta property="og:url" content="https://ciif.africa/programmes/food-days.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="../assets/css/ciifa.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
-
-<nav class="nav">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
   <div class="wrap">
-    <a class="logo" href="../index.html"><img class="lm-light" src="../assets/img/ciifa-logo.png" alt="CIIFA"><img class="lm-dark" src="../assets/img/ciifa-logo-dark.png" alt="CIIFA"></a>
-    <div class="navlinks" style="display:flex">
-      <a href="../safehouse.html">← The SafeHouse</a>
-    </div>
-  </div>
-</nav>
-
-<header class="hero slim prog photo" style="--img:url('../assets/img/photos/sh-lawn.jpg');--pc:var(--safe)">
-  <div class="wrap">
-    <div class="kicker" id="h-series">Food Days · GT's Lawn at the SafeHouse</div>
-    <h1 id="h-event">On The Grill</h1>
-    <p class="lead"><span id="h-date"></span> · <span id="h-time"></span> · Ikoyi, Lagos. <span id="h-tagline"></span></p>
+    <a class="nav__logo" href="../index.html" aria-label="CIIFA home"><img class="logo-dark" src="../assets/img/ciifa-logo-dark.png" alt="CIIFA - Creative Industries Initiative for Africa" width="97" height="38"><img class="logo-light" src="../assets/img/ciifa-logo.png" alt="" width="97" height="38"></a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="../safehouse.html">The SafeHouse</a>
+      <a href="../programmes.html">Programmes</a>
+      <a href="../about.html">About</a>
+      <a href="../contact.html">Contact</a>
+      <a class="btn btn-lime nav__cta" href="../safehouse.html#book">Book a visit</a>
+    </nav>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span><span></span></button>
   </div>
 </header>
+<div class="menu" id="menu" aria-hidden="true">
+  <ul class="menu__links">
+    <li><a href="../index.html"><small>01</small>Home</a></li>
+    <li><a href="../safehouse.html"><small>02</small>The SafeHouse</a></li>
+    <li><a href="../programmes.html"><small>03</small>Programmes</a></li>
+    <li><a href="../about.html"><small>04</small>About</a></li>
+    <li><a href="../contact.html"><small>05</small>Contact</a></li>
+  </ul>
+  <a class="btn btn-lime" href="../safehouse.html#book">Book a visit <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  <div class="menu__foot">
+    <a href="mailto:info@ciif.africa">info@ciif.africa</a>
+    <a href="tel:+2347017341434">0701 734 1434</a>
+    <span>4B Onikoyi Lane, Parkview Estate, Ikoyi, Lagos</span>
+  </div>
+</div>
+<main id="main">
+<section class="page-hero on-ink" aria-labelledby="h-event">
+  <div class="page-hero__art" data-africa="ambient" aria-hidden="true"><canvas></canvas></div>
+  <div class="wrap">
+    <span class="eyebrow"><svg viewBox="0 0 171 191" aria-hidden="true"><path d="M60 0L78 0L130 15L159 68L171 69L147 110L150 137L117 182L95 191L76 142L79 121L60 86L57 84L24 90L0 68L6 35L38 1Z"/></svg>Food Days at the SafeHouse</span>
+    <h1 id="h-event">Dinner on the lawn</h1>
+    <p class="lead" id="h-lead">Our chef takes over the lawn for the evening: 30 seats, one menu, drinks at the bar, music from the studios.</p>
+  </div>
+</section>
 
-<section class="block">
-  <div class="wrap fd-grid">
-
-    <div>
-      <img class="poster" id="poster" src="../assets/img/photos/food-days-flyer.jpg" alt="On The Grill flyer: ram suya, chicken suya, grilled croaker, shawarma, suya shawarma">
+<section class="section bg-paper" id="book" aria-live="polite">
+  <div class="wrap" id="closed">
+    <h2 class="h2" id="closed-title">No date is open right now.</h2>
+    <p class="lead" id="closed-text" style="margin-top:20px">We are not taking bookings or payments for Food Days at the moment. Write to us and we will tell you when the next date is set.</p>
+    <div class="btn-row" style="margin-top:32px">
+      <a class="btn btn-ink" id="closed-cta" href="../contact.html?topic=fooddays#write">Ask about the next date</a>
+      <a class="link-arrow" href="../safehouse.html">See the SafeHouse</a>
     </div>
+  </div>
 
+  <div class="wrap book" id="open" hidden>
+    <div class="book__aside">
+      <img id="poster" src="../assets/img/photos/sh-lawn.jpg" alt="" style="width:100%;border-radius:20px">
+      <h2 class="h2" id="price" style="margin-top:24px"></h2>
+      <p id="seatnote"></p>
+      <p class="muted" id="fd-menu"></p>
+      <p class="muted" id="sides"></p>
+      <p class="muted" id="drinks"></p>
+    </div>
     <div>
-      <h2 class="title" style="font-size:26px">Book your seat</h2>
-      <div class="bigprice" id="price"></div>
-      <div class="seatbar"><i id="seatfill" style="width:0%"></i></div>
-      <div class="seatnote" id="seatnote">Checking seats…</div>
-
-      <div class="chips menu-chips" id="menuchips" style="margin-top:16px"></div>
-      <p style="font-size:14px;color:var(--muted)" id="sides"></p>
-      <p style="font-size:13.5px;color:var(--muted)" id="drinks"></p>
-
-      <form class="f-form" id="bookform" style="margin-top:18px">
-        <div><label for="f-name">Your name</label><input id="f-name" type="text" required></div>
-        <div><label for="f-email">Email</label><input id="f-email" type="email" required></div>
-        <div><label for="f-phone">Phone (WhatsApp)</label><input id="f-phone" type="tel" required placeholder="080..."></div>
-        <div><label for="f-seats">Seats</label>
-          <select id="f-seats"></select></div>
-        <button type="submit" id="bookbtn">Reserve &amp; get payment details</button>
-        <p style="font-size:12.5px;color:var(--muted);margin-top:2px">Your seat is held when payment is confirmed. First paid, first seated.</p>
-      </form>
-
-      <div class="paybox" id="paybox">
-        <h3>Almost there, <span id="p-name"></span>.</h3>
-        <p style="font-size:15px;color:#b9c4b0">Pay <b style="color:var(--lime)" id="p-total"></b> for <span id="p-seats"></span>.</p>
-        <a class="btn primary" id="paylink" href="#" target="_blank" rel="noopener" style="display:none;margin:10px 0 4px">Pay online now →</a>
-        <p id="or-transfer" style="font-size:14px;color:#9aa694;margin-top:8px">Or transfer directly to:</p>
-        <div class="acct">
-          <div class="row"><span>Bank</span><b id="a-bank"></b></div>
-          <div class="row"><span>Account</span><span style="display:flex;gap:10px;align-items:center"><b class="num" id="a-number"></b><button class="copybtn" id="copyacct" type="button">Copy</button></span></div>
-          <div class="row"><span>Name</span><b id="a-name"></b></div>
+      <form class="form" id="bookform">
+        <div class="field"><label for="f-name">Your name</label><input id="f-name" type="text" autocomplete="name" required></div>
+        <div class="field"><label for="f-email">Email</label><input id="f-email" type="email" autocomplete="email" required></div>
+        <div class="field"><label for="f-phone">Phone (WhatsApp)</label><input id="f-phone" type="tel" autocomplete="tel" required></div>
+        <div class="field"><label for="f-seats">Seats</label><select id="f-seats"></select></div>
+        <small class="form__privacy">We use your details only for this booking. The form is delivered to us by FormSubmit. <a href="../privacy.html">How we handle your details</a>.</small>
+        <p id="failed" role="alert" class="field--full" hidden>Your booking did not reach us, so please do not pay yet. <a class="link-arrow" id="wa-failed" href="../contact.html">Send it on WhatsApp instead</a></p>
+        <div class="form__foot">
+          <small>Your seat is held when payment is confirmed.</small>
+          <button class="btn btn-ink" type="submit" id="bookbtn"><span>Reserve and get payment details</span></button>
         </div>
-        <p style="font-size:14.5px;color:#b9c4b0">Then send your transfer receipt on WhatsApp to confirm your seat:</p>
-        <a class="wa" id="wa-receipt" href="#">Send receipt on WhatsApp</a>
-        <p style="font-size:12.5px;color:#9aa694;margin-top:14px">No payment at the gate. Unconfirmed reservations are released within 2 hours of reservation.</p>
-      </div>
-
-      <div class="soldout" id="soldout">
-        <h2>All 30 seats are gone.</h2>
-        <p style="color:#b9c4b0;margin:8px 0 4px">This edition is fully booked. But the grill is still on: order your bowls for delivery and chop at home.</p>
-        <a class="wa" id="wa-delivery" href="#">Order delivery on WhatsApp</a>
+      </form>
+      <div class="addr-card" id="paybox" tabindex="-1" hidden>
+        <h3 id="p-title"></h3>
+        <p id="p-total"></p>
+        <p id="paylink-row" hidden><a class="btn btn-ink" id="paylink" href="../contact.html" target="_blank" rel="noopener">Pay online</a></p>
+        <p>Bank: <b id="a-bank"></b><br>Account number: <b id="a-number"></b> <button class="link-arrow" id="copyacct" type="button">Copy</button><br>Name: <b id="a-name"></b></p>
+        <p>Then send your receipt on WhatsApp to confirm your seat. There is no payment at the gate. Reservations not confirmed within 2 hours are released.</p>
+        <a class="btn btn-ink" id="wa-receipt" href="../contact.html">Send receipt on WhatsApp</a>
       </div>
     </div>
   </div>
 </section>
-
-<footer>
+</main>
+<footer class="footer">
   <div class="wrap">
-    <div class="legal">
-      <span>© 2026 CIIFA SafeHouse · GT's Lawn · 4B Onikoyi Lane, Parkview Estate, Ikoyi, Lagos</span>
-      <span>Private event page · please don't share outside the group · <a href="../privacy.html">Privacy</a></span>
+    <div class="footer__top">
+      <div class="footer__brand">
+        <img src="../assets/img/ciifa-logo-dark.png" alt="CIIFA" width="112" height="44" loading="lazy">
+        <a class="footer__mail" href="mailto:info@ciif.africa">info@ciif.africa</a>
+        <p class="footer__addr">The Creative Industries Initiative for Africa. Lagos, Nigeria.<br>4B Onikoyi Lane, Parkview Estate, Ikoyi, Lagos</p>
+      </div>
+      <div class="footer__col">
+        <h3>Visit</h3>
+        <a href="../safehouse.html">The SafeHouse</a>
+        <a href="https://ciif.africa/programmes/food-days.html">Food Days</a>
+        <a href="../programmes.html">Programmes</a>
+      </div>
+      <div class="footer__col">
+        <h3>CIIFA</h3>
+        <a href="../about.html">About &amp; team</a>
+        <a href="../contact.html">Contact</a>
+        <a href="mailto:info@ciif.africa">info@ciif.africa</a>
+        <a href="tel:+2347017341434">0701 734 1434</a>
+      </div>
+    </div>
+    <div class="footer__legal">
+      <span>© <span data-year>2026</span> Creative Industries Initiative for Africa (CIIFA). · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></span>
+      <span>CBA for Africa is executed by CIIFA for the Creative Talent Foundation (CTF).</span>
     </div>
   </div>
 </footer>
-
+<script src="../assets/js/site.js" defer></script>
+<script src="../assets/js/africa.js" defer></script>
 <script>
+/* Food Days booking. The page is closed unless data/food-days.json says status "open",
+   has seats left AND its "dateISO" is still in the future, so a past event closes itself. */
 (function(){
-  const $ = id => document.getElementById(id);
-  const fmt = n => '₦' + n.toLocaleString('en-NG');
-  let C = null;
+  var $ = function(id){ return document.getElementById(id); };
+  var fmt = function(n){ return '₦' + Number(n).toLocaleString('en-NG'); };
+  var C = null;
+  function wa(text){ return 'https://wa.me/' + C.whatsapp + '?text=' + encodeURIComponent(text); }
 
-  fetch('../data/food-days.json?cb=' + Date.now()).then(r => r.json()).then(cfg => {
+  fetch('../data/food-days.json?cb=' + Date.now()).then(function(r){ if (!r.ok) throw 0; return r.json(); }).then(function(cfg){
     C = cfg;
-    $('h-series').textContent = 'Food Days · GT’s Lawn at the SafeHouse';
+    var when = Date.parse(cfg.dateISO || '');
+    if (cfg.status !== 'open' || isNaN(when) || when <= Date.now()) return;
+    var left = Math.max(0, cfg.capacity - cfg.booked);
     $('h-event').textContent = cfg.event;
-    $('h-date').textContent = cfg.date;
-    $('h-time').textContent = cfg.time;
-    $('h-tagline').textContent = cfg.tagline;
-    if (cfg.flyer) $('poster').src = '../assets/img/photos/' + cfg.flyer;
-    document.title = cfg.event + ' · Food Days · GT’s Lawn';
-    $('price').innerHTML = fmt(cfg.price) + ' <small>' + (cfg.priceNote || 'per seat') + '</small>';
-    $('menuchips').innerHTML = cfg.menu.map(m => '<span class="chip">' + m + '</span>').join('');
+    $('h-lead').textContent = cfg.date + ', ' + cfg.time + ', Ikoyi, Lagos. ' + cfg.tagline;
+    if (!left) {
+      $('closed-title').textContent = 'This date is fully booked.';
+      $('closed-text').textContent = 'You can still order your bowls for delivery.';
+      $('closed-cta').textContent = 'Order delivery on WhatsApp';
+      $('closed-cta').href = wa('Hello! ' + cfg.event + ' is sold out. I would like to order for delivery. My name is ');
+      return;
+    }
+    $('closed').hidden = true; $('open').hidden = false;
+    document.querySelectorAll('#open [data-reveal]').forEach(function(e){ e.classList.add('is-in'); });
+    if (cfg.flyer) { $('poster').src = '../assets/img/photos/' + cfg.flyer; $('poster').alt = cfg.event + ' flyer'; }
+    $('price').textContent = fmt(cfg.price) + ' ' + (cfg.priceNote || 'per seat').split(' · ')[0];
+    $('seatnote').textContent = left + ' of ' + cfg.capacity + ' seats left';
+    $('fd-menu').textContent = cfg.menu.join(', ');
     $('sides').textContent = 'Served with: ' + cfg.sides;
     $('drinks').textContent = cfg.drinksNote;
     $('a-bank').textContent = cfg.account.bank;
     $('a-number').textContent = cfg.account.number;
     $('a-name').textContent = cfg.account.name;
-    if (cfg.paymentLink) {
-      $('paylink').href = cfg.paymentLink;
-      $('paylink').style.display = 'inline-block';
-      $('or-transfer').textContent = 'Or transfer directly to:';
-    } else {
-      $('or-transfer').textContent = 'Transfer to:';
-    }
-
-    const left = Math.max(0, cfg.capacity - cfg.booked);
-    $('seatfill').style.width = Math.min(100, (cfg.booked / cfg.capacity) * 100) + '%';
-    const maxSel = Math.min(cfg.maxSeatsPerBooking, Math.max(left, 1));
-    $('f-seats').innerHTML = Array.from({length: maxSel}, (_, i) =>
-      '<option value="' + (i+1) + '">' + (i+1) + ' seat' + (i ? 's' : '') + ' · ' + fmt(cfg.price * (i+1)) + '</option>').join('');
-
-    if (cfg.status !== 'open' || left <= 0) {
-      $('seatnote').textContent = 'Fully booked.';
-      $('bookform').classList.add('closedform');
-      $('soldout').classList.add('show');
-      $('wa-delivery').href = 'https://wa.me/' + cfg.whatsapp + '?text=' +
-        encodeURIComponent('Hello! ' + cfg.event + ' is sold out. I’d like to order Food Days bowls for DELIVERY instead. My name is ');
-    } else {
-      $('seatnote').textContent = left + ' of ' + cfg.capacity + ' seats left' + (left <= 5 ? ' · almost gone' : '');
-    }
-  }).catch(() => { $('seatnote').textContent = 'Could not load seat count. You can still book below.'; });
+    if (cfg.paymentLink) { $('paylink').href = cfg.paymentLink; $('paylink-row').hidden = false; }
+    for (var i = 1; i <= Math.min(cfg.maxSeatsPerBooking, left); i++)
+      $('f-seats').add(new Option(i + (i > 1 ? ' seats' : ' seat') + ', ' + fmt(cfg.price * i), i));
+  }).catch(function(){ C = null; });
 
   $('bookform').addEventListener('submit', function(e){
     e.preventDefault();
-    const name = $('f-name').value.trim(), email = $('f-email').value.trim(),
-          phone = $('f-phone').value.trim(), seats = parseInt($('f-seats').value || '1', 10);
-    if (!name || !email || !phone) return;
-    const total = (C ? C.price : 38500) * seats;
+    if (!C) return;
+    var name = $('f-name').value.trim(), email = $('f-email').value.trim(), phone = $('f-phone').value.trim();
+    var seats = parseInt($('f-seats').value, 10), total = C.price * seats;
+    if (!name || !email || !phone || !seats) return;
+    var label = $('bookbtn').querySelector('span'), was = 'Reserve and get payment details';
+    var said = seats + (seats > 1 ? ' seats' : ' seat') + ' for ' + C.event + ', ' + C.date + ' (' + name + ', ' + phone + ')';
+    $('bookbtn').disabled = true; label.textContent = 'Sending…'; $('failed').hidden = true;
+    var stop = new AbortController(), timer = setTimeout(function(){ stop.abort(); }, 20000);
 
-    // record the reservation (email to the team); never block payment details on it
     fetch('https://formsubmit.co/ajax/info@ciif.africa', {
-      method: 'POST',
+      method: 'POST', signal: stop.signal,
       headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
       body: JSON.stringify({
-        _subject: 'FOOD DAYS booking: ' + name + ' (' + seats + ' seat' + (seats>1?'s':'') + ')',
-        _cc: 'gt@godwintom.com,ea@godwintom.com',
-        _template: 'table',
-        event: C ? (C.event + ' · ' + C.date) : 'Food Days',
-        name: name, email: email, phone: phone,
+        _subject: 'FOOD DAYS booking: ' + name + ' (' + seats + ')',
+        _cc: 'gt@godwintom.com,ea@godwintom.com', _template: 'table',
+        event: C.event + ', ' + C.date, name: name, email: email, phone: phone,
         seats: seats, total: total.toLocaleString('en-NG')
       })
-    }).catch(function(){});
-
-    $('p-name').textContent = name.split(' ')[0];
-    $('p-total').textContent = fmt(total);
-    $('p-seats').textContent = seats + ' seat' + (seats > 1 ? 's' : '');
-    $('wa-receipt').href = 'https://wa.me/' + (C ? C.whatsapp : '2349041995624') + '?text=' +
-      encodeURIComponent('Hello! I’ve booked ' + seats + ' seat' + (seats>1?'s':'') + ' for ' +
-        (C ? C.event : 'Food Days') + ' (' + name + ', ' + phone + '). Here is my transfer receipt:');
-    $('paybox').classList.add('show');
-    $('bookbtn').textContent = 'Reservation noted ✓';
-    $('bookbtn').disabled = true;
-    $('paybox').scrollIntoView({behavior: 'smooth'});
+    }).then(function(r){ return r.json().then(function(j){ if (!r.ok || String(j.success) !== 'true') throw 0; }); })
+    .then(function(){
+      $('p-title').textContent = 'Almost there, ' + name.split(' ')[0] + '.';
+      $('p-total').textContent = 'Pay ' + fmt(total) + ' for ' + seats + (seats > 1 ? ' seats.' : ' seat.');
+      $('wa-receipt').href = wa('Hello! I have booked ' + said + '. Here is my transfer receipt:');
+      $('bookform').hidden = true; $('paybox').hidden = false; $('paybox').focus();
+    }).catch(function(){
+      $('wa-failed').href = wa('Hello! The website could not send my booking: ' + said + '. My email is ' + email + '.');
+      $('failed').hidden = false; $('bookbtn').disabled = false; label.textContent = was;
+    }).finally(function(){ clearTimeout(timer); });
   });
 
   $('copyacct').addEventListener('click', function(){
-    const n = $('a-number').textContent;
-    (navigator.clipboard ? navigator.clipboard.writeText(n) : Promise.reject()).then(
-      () => { this.textContent = 'Copied ✓'; setTimeout(() => this.textContent = 'Copy', 1800); },
-      () => { this.textContent = n; }
-    );
+    var b = this;
+    (navigator.clipboard ? navigator.clipboard.writeText($('a-number').textContent) : Promise.reject()).then(
+      function(){ b.textContent = 'Copied'; }, function(){ b.textContent = 'Please copy it by hand'; });
   });
 })();
 </script>
