@@ -316,7 +316,7 @@ html:not(.js) .rot > span + span{display:none}
   background:linear-gradient(var(--lime),var(--lime)) 0 100%/0 2px no-repeat;padding-bottom:6px;transition:background-size .6s var(--ease)}
 .footer__mail:hover{background-size:100% 2px}
 .footer__addr{margin-top:20px;color:var(--on-ink-muted);max-width:40ch}
-.footer h4{font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--on-ink-muted);margin-bottom:14px}
+.footer h3,.footer h4{font-size:12.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--on-ink-muted);margin-bottom:14px}
 .footer__col a{display:block;width:fit-content;padding:6px 0;color:rgba(255,255,255,.86);transition:color .2s}
 .footer__col a:hover{color:var(--lime)}
 .footer__legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 32px;margin-top:clamp(56px,7vw,96px);padding:24px 0 32px;border-top:1px solid var(--line-ink);font-size:13.5px;color:var(--on-ink-muted)}
@@ -378,7 +378,7 @@ html:not(.js) .rot > span + span{display:none}
 .person{display:flex;align-items:center;gap:18px;padding-top:22px;border-top:1px solid var(--ink)}
 .person__mono{flex:none;width:64px;height:64px;border-radius:50%;background:var(--ink);color:var(--lime);display:grid;place-items:center;font-size:19px;font-weight:600;letter-spacing:.03em;transition:background-color .3s,color .3s}
 .person:hover .person__mono{background:var(--lime);color:var(--ink)}
-.person h4{font-size:20px;font-weight:600;letter-spacing:-.015em;line-height:1.2}
+.person h3,.person h4{font-size:20px;font-weight:600;letter-spacing:-.015em;line-height:1.2}
 .person p{font-size:15px;color:var(--muted);margin-top:2px;line-height:1.4}
 @media (max-width:900px){.team{grid-template-columns:1fr 1fr}}
 @media (max-width:560px){.team{grid-template-columns:1fr}}
@@ -483,6 +483,8 @@ html:not(.js) .rot > span + span{display:none}
 .field input:user-invalid,.field select:user-invalid,.field textarea:user-invalid{border-color:#C2412D}
 .hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}
 .form__foot{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px;margin-top:4px}
+.form__privacy{grid-column:1/-1;color:var(--muted);font-size:14px;line-height:1.5}
+.form__privacy a{color:var(--green);text-decoration:underline;text-underline-offset:3px}
 .form__foot small{color:var(--muted);font-size:14px;max-width:40ch}
 .form .btn[disabled]{opacity:.6;pointer-events:none}
 @media (max-width:640px){.form{grid-template-columns:1fr}}

@@ -120,3 +120,9 @@ details + computed total + WhatsApp receipt link. At booked >= capacity (or stat
 flips to sold out and pushes WhatsApp delivery orders.
 **Ops: after confirming transfers, run `.\update-seats.ps1 <confirmed-seat-count>`** (sets counter + deploys).
 Next event: edit the JSON (event/date/menu/flyer image) and deploy.
+
+### Food Days since 26 Dec 2026: closed, and it closes itself
+
+Bookings are closed (`status: "closed"`). To open a new date, edit `site/data/food-days.json`: set `event`, `date`, `time`, `price`, `menu`, `flyer`, set `booked` to 0, set `dateISO` to the start time (for example `2027-02-03T18:00:00+01:00`) and set `status` to `"open"`. Then deploy.
+The page only takes bookings while `status` is open, seats remain and `dateISO` is in the future. Payment details appear only after the booking email has been accepted; if it fails, the guest is told not to pay and is sent to WhatsApp.
+Also change the Food Days wording on `index.html` and `safehouse.html`, which says the next date is not set yet.
